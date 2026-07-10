@@ -1,0 +1,23 @@
+# ninja log v7
+63	269	8053478887203819	SistemaMonitoreoVital_autogen/timestamp	8cd75b83ef797f17
+63	269	8053478887203819	SistemaMonitoreoVital_autogen/mocs_compilation.cpp	8cd75b83ef797f17
+63	269	8053478887203819	C:/Users/alexa/OneDrive/Desktop/Estructura_Datos/SistemaMonitoreoVital/build/SistemaMonitoreoVital_autogen/timestamp	8cd75b83ef797f17
+63	269	8053478887203819	C:/Users/alexa/OneDrive/Desktop/Estructura_Datos/SistemaMonitoreoVital/build/SistemaMonitoreoVital_autogen/mocs_compilation.cpp	8cd75b83ef797f17
+331	440	8053466955314553	CMakeFiles/SistemaMonitoreoVital.dir/SistemaMonitoreoVital_autogen/mocs_compilation.cpp.obj	3e52055c28ed070e
+270	2193	8053478889269096	CMakeFiles/SistemaMonitoreoVital.dir/main.cpp.obj	18ecf821abc5288a
+274	2878	8053478889319121	CMakeFiles/SistemaMonitoreoVital.dir/MainWindow.cpp.obj	335217415f8ded81
+2878	3088	8053478915353487	SistemaMonitoreoVital.exe	5a424a13483bcab9
+29	491	8053494471120491	build.ninja	7fec0a72f56f83b3
+29	491	8053494471060438	C:/Users/alexa/OneDrive/Desktop/Estructura_Datos/SistemaMonitoreoVital/build/cmake_install.cmake	7fec0a72f56f83b3
+347	815	8053466955472447	CMakeFiles/SistemaMonitoreoVital.dir/structures/PilaAlertas.cpp.obj	ff73a826177a5d2d
+300	761	8053474203333317	CMakeFiles/SistemaMonitoreoVital.dir/structures/ColaLecturas.cpp.obj	e00412b4eec449f4
+280	798	8053478889364390	CMakeFiles/SistemaMonitoreoVital.dir/structures/ListaHistorial.cpp.obj	38b5709970051e8f
+91	358	8053494541702880	SistemaMonitoreoVital_autogen/timestamp	8cd75b83ef797f17
+91	358	8053494541702880	SistemaMonitoreoVital_autogen/mocs_compilation.cpp	8cd75b83ef797f17
+91	358	8053494541702880	C:/Users/alexa/OneDrive/Desktop/Estructura_Datos/SistemaMonitoreoVital/build/SistemaMonitoreoVital_autogen/timestamp	8cd75b83ef797f17
+91	358	8053494541702880	C:/Users/alexa/OneDrive/Desktop/Estructura_Datos/SistemaMonitoreoVital/build/SistemaMonitoreoVital_autogen/mocs_compilation.cpp	8cd75b83ef797f17
+370	3581	8053494544492295	CMakeFiles/SistemaMonitoreoVital.dir/structures/ArbolPacientes.cpp.obj	de36b7e6d3ddd541
+376	4019	8053494544547554	CMakeFiles/SistemaMonitoreoVital.dir/files/GestorCSV.cpp.obj	f8f35313b25b58c3
+360	7866	8053494544396272	CMakeFiles/SistemaMonitoreoVital.dir/main.cpp.obj	18ecf821abc5288a
+366	9075	8053494544452283	CMakeFiles/SistemaMonitoreoVital.dir/MainWindow.cpp.obj	335217415f8ded81
+9076	9622	8053494631550737	SistemaMonitoreoVital.exe	8febe8571aa3369

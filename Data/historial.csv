@@ -1,0 +1,6 @@
+codigo,nombre,bpm,spo2,temperatura,estado,tendencia,fechaHora
+ACO-001,Pavel,122,96.9583,38.0585,Alerta,→,2026-07-09 20:18:36
+ACO-002,Alexander,118,91.6836,36.5306,Atención,→,2026-07-09 20:18:40
+ACO-001,Pavel,104,87.4984,35.3339,Alerta,→,2026-07-09 20:18:43
+ACO-003,Abel,119,92.5416,35.0386,Alerta,→,2026-07-09 20:35:37
+ACO-002,Alexander,74,87.8056,35.0995,Alerta,↓,2026-07-09 20:35:52

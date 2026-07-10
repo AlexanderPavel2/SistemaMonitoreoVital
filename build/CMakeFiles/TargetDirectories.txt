@@ -1,0 +1,5 @@
+C:/Users/alexa/OneDrive/Desktop/Estructura_Datos/SistemaMonitoreoVital/build/CMakeFiles/SistemaMonitoreoVital.dir
+C:/Users/alexa/OneDrive/Desktop/Estructura_Datos/SistemaMonitoreoVital/build/CMakeFiles/edit_cache.dir
+C:/Users/alexa/OneDrive/Desktop/Estructura_Datos/SistemaMonitoreoVital/build/CMakeFiles/rebuild_cache.dir
+C:/Users/alexa/OneDrive/Desktop/Estructura_Datos/SistemaMonitoreoVital/build/CMakeFiles/SistemaMonitoreoVital_autogen_timestamp_deps.dir
+C:/Users/alexa/OneDrive/Desktop/Estructura_Datos/SistemaMonitoreoVital/build/CMakeFiles/SistemaMonitoreoVital_autogen.dir
